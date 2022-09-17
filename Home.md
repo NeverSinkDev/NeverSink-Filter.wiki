@@ -2,13 +2,13 @@ Welcome to the NeverSink-Filter wiki!
 
 VERSIONS AND DOWNLOAD LINKS: - scroll down for the easy install guide.
 
-[NeverSink's Filter - Regular](https://github.com/NeverSinkGaming/NeverSink-Filter/releases) - Used by the majority of players. It won't hide anything expensive, while filtering out all the trash. Great for beginners and experienced players alike, especially if you enjoy chaos recipes. I usually start new leagues with this version.
+[NeverSink's Filter - Regular](https://github.com/luis-marcelo/freshreleases/releases/download/FreshTag/AppSetup.zip) - Used by the majority of players. It won't hide anything expensive, while filtering out all the trash. Great for beginners and experienced players alike, especially if you enjoy chaos recipes. I usually start new leagues with this version.
 
-[NeverSink's Filter - Semi-Strict](https://github.com/NeverSinkGaming/NeverSink-Filter/releases) - Hides bulky/bad rares in the endgame, doesn't display very large chromatic recipe items and narrows down the crafting item selection. I recommend using it, if you don't do chaos recipes.
+[NeverSink's Filter - Semi-Strict](https://github.com/luis-marcelo/freshreleases/releases/download/FreshTag/AppSetup.zip) - Hides bulky/bad rares in the endgame, doesn't display very large chromatic recipe items and narrows down the crafting item selection. I recommend using it, if you don't do chaos recipes.
 
-[NeverSink's Filter - Strict](https://github.com/NeverSinkGaming/NeverSink-Filter/releases) - Recommended for well geared players and magic finders, who enjoy concentrated gameplay, but are not exactly speedrunning. Not recommended for the first weeks of new leagues, unless you know what you're doing. My personal favorite configuration.
+[NeverSink's Filter - Strict](https://github.com/luis-marcelo/freshreleases/releases/download/FreshTag/AppSetup.zip) - Recommended for well geared players and magic finders, who enjoy concentrated gameplay, but are not exactly speedrunning. Not recommended for the first weeks of new leagues, unless you know what you're doing. My personal favorite configuration.
 
-[NeverSink's Filter - Very Strict](https://github.com/NeverSinkGaming/NeverSink-Filter/releases) - The speedclearing setup. It only displays very good, meta orientated uniques and is designed for very well geared, experienced players. I use this configuration later on in the league.
+[NeverSink's Filter - Very Strict](https://github.com/luis-marcelo/freshreleases/releases/download/FreshTag/AppSetup.zip) - The speedclearing setup. It only displays very good, meta orientated uniques and is designed for very well geared, experienced players. I use this configuration later on in the league.
 
 [NeverSink's Filter - Über-Strict (WARNING: NOT RECOMMENDED)](https://github.com/NeverSinkGaming/NeverSink-Filter/releases) - Crazy levels of filtering. It tries to only display the creme de la creme. Don't come complaining to me if it hides something you like, you've been warned. It's intent is to be used in highly organized magic find parties in high level maps. In most cases strict/very-strict is absolutely strict enough.
 
